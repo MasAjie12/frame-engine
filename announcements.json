@@ -1,9 +1,9 @@
 {
   "announcements": [
     {
-      "id": "2026-12-max-quality-fix",
-      "title": "MAX QUALITY Sudah Kembali Normal!",
-      "message": "Halo semuanya!\n\nKabar baik! Metode \"MAX QUALITY\" sudah kami perbaiki di FRAME ENGINE v1.2.8 dan sekarang sudah bisa digunakan kembali dengan normal.\n\nTerima kasih sudah sabar menunggu dan melaporkan kendala yang kalian alami.\n\nSilahkan update FRAME ENGINE ke v1.2.8. Buka Settings, klik \"Periksa Pembaruan\", lalu \"Download Update\".\n\nSalam,\nFRAME ENGINE DEV TEAM"
+      "id": "2026-12-max-quality-maintenance",
+      "title": "MAX QUALITY Sedang Dalam Pemeliharaan",
+      "message": "Halo semuanya!\n\nKami menemukan bahwa video yang diproses dengan metode \"MAX QUALITY\" bisa kembali terkompresi oleh TikTok beberapa hari setelah diunggah.\n\nKarena itu, kami sedang menguji metode baru untuk MAX QUALITY. Mulai FRAME ENGINE v1.2.9, MAX QUALITY kami kunci sementara dan akan dibuka kembali setelah hasil ujinya kami pastikan bagus.\n\nSelama masa pemeliharaan, silakan gunakan \"FFMPEG METHOD\" yang tetap bisa dipakai seperti biasa.\n\nSilakan update FRAME ENGINE ke v1.2.9. Buka Settings, klik \"Periksa Pembaruan\", lalu \"Download Update\".\n\nTerima kasih atas kesabaran dan dukungan kalian!\n\nSalam,\nFRAME ENGINE DEV TEAM"
     }
   ]
 }

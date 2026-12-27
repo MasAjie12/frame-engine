@@ -1,9 +1,9 @@
 {
   "announcements": [
     {
-      "id": "2026-12-max-quality-maintenance",
-      "title": "MAX QUALITY Sedang Dalam Pemeliharaan",
-      "message": "Halo semuanya!\n\nKami menemukan bahwa video yang diproses dengan metode \"MAX QUALITY\" bisa kembali terkompresi oleh TikTok beberapa hari setelah diunggah.\n\nKarena itu, kami sedang menguji metode baru untuk MAX QUALITY. Mulai FRAME ENGINE v1.2.9, MAX QUALITY kami kunci sementara dan akan dibuka kembali setelah hasil ujinya kami pastikan bagus.\n\nSelama masa pemeliharaan, silakan gunakan \"FFMPEG METHOD\" yang tetap bisa dipakai seperti biasa.\n\nSilakan update FRAME ENGINE ke v1.2.9. Buka Settings, klik \"Periksa Pembaruan\", lalu \"Download Update\".\n\nTerima kasih atas kesabaran dan dukungan kalian!\n\nSalam,\nFRAME ENGINE DEV TEAM"
+      "id": "2026-12-v1-3-0-max-quality-uji-coba",
+      "title": "MAX QUALITY Dibuka Kembali (Uji Coba)",
+      "message": "Halo semuanya!\n\nFRAME ENGINE v1.3.0 sudah tersedia! MAX QUALITY kami buka kembali dengan metode patch terbaru.\n\nPerlu diketahui, metode terbaru ini masih dalam tahap uji coba.\n\nKami butuh bantuan kalian! Setelah mengunggah video hasil patch MAX QUALITY, cek kembali kualitasnya dalam 8-12 jam. Jika video masih dikompres lagi oleh TikTok, segera kabari kami dengan menyertakan:\n- Link video TikTok\n- Jam video diunggah\n- Durasi dan resolusi video\n\nKirim feedback melalui Discord atau TikTok kami yang ada di bagian bawah aplikasi. Setiap laporan sangat membantu kami menyempurnakan metode ini.\n\nCara update: buka Settings, klik \"Periksa Pembaruan\", lalu \"Download Update\".\n\nTerima kasih atas dukungan kalian!\n\nSalam,\nFRAME ENGINE DEV TEAM"
     }
   ]
 }

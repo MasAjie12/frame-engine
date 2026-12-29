@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRAME ENGINE: jaga kualitas video TikTok kamu</title>
+<meta name="description" content="Aplikasi Windows yang menyiapkan video MP4 sebelum diunggah ke TikTok, supaya kualitasnya tetap terjaga. Download versi terbaru di sini.">
+<meta name="theme-color" content="#b7babc">
+<link rel="canonical" href="https://masajie12.github.io/frame-engine/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="FRAME ENGINE: jaga kualitas video TikTok kamu">
+<meta property="og:description" content="Aplikasi Windows yang menyiapkan video MP4 sebelum diunggah ke TikTok.">
+<meta property="og:url" content="https://masajie12.github.io/frame-engine/">
+<meta property="og:image" content="https://masajie12.github.io/frame-engine/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#isi">Langsung ke isi</a>
+
+<header class="nav wrap">
+  <a class="brand" href="#top"><img src="img/logo.png" alt="" width="36" height="36">FRAME ENGINE</a>
+  <nav aria-label="Menu utama">
+    <a href="#cara">Cara pakai</a>
+    <a href="#mode">Pilihan mode</a>
+    <a href="#lisensi">Lisensi</a>
+    <a href="#tanya">Tanya jawab</a>
+  </nav>
+</header>
+
+<main id="isi">
+  <section class="hero wrap" id="top">
+    <div class="hero-text">
+      <h1>Videomu jernih saat diedit. Jaga tetap jernih di TikTok.</h1>
+      <p class="lead">FRAME ENGINE menyiapkan file MP4 kamu sebelum diunggah, supaya detail hasil editan tidak hilang karena kompresi TikTok.</p>
+      <div class="actions">
+        <a class="button" data-download href="https://github.com/MasAjie12/frame-engine/releases/latest">Download untuk Windows</a>
+        <button class="button quiet" id="share" type="button" hidden>Kirim link ke PC</button>
+      </div>
+      <p class="note"><span data-version>Versi terbaru dari GitHub</span>. Windows 10 atau 11, 64-bit. Perlu lisensi untuk memakainya.</p>
+    </div>
+
+    <figure class="compare" id="compare">
+      <div class="stage">
+        <img src="img/asli.webp" width="800" height="1000" alt="Potongan gameplay asli 1080p: helai rumput, tas, dan senjata terlihat tajam." fetchpriority="high">
+        <img class="soft" src="img/simulasi.webp" width="800" height="1000" alt="Potongan yang sama setelah dikompres berat: rumput dan karakter terlihat buram.">
+        <span class="cut" aria-hidden="true"></span>
+        <span class="grip" aria-hidden="true"></span>
+        <input id="slider" type="range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan gambar terkompres dan gambar asli">
+      </div>
+      <figcaption>
+        <span>Terkompres</span><span>File asli</span>
+        <small>Simulasi untuk menunjukkan efek kompresi: klip 1080p 20 Mbps yang dikecilkan menjadi 540p 0,6 Mbps. Bukan rekaman dari TikTok.</small>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="how" id="cara">
+    <div class="wrap how-grid">
+      <div>
+        <h2>Pilih video, proses, simpan. Lalu unggah.</h2>
+        <ol>
+          <li><h3>Pilih file MP4</h3><p>Ekspor dari CapCut, Premiere, atau aplikasi lain. Video harus punya suara AAC, dan itu setelan ekspor yang umum.</p></li>
+          <li><h3>Pilih mode, lalu proses</h3><p>Gambar tidak di-encode ulang, jadi prosesnya cepat dan tidak menurunkan kualitas.</p></li>
+          <li><h3>Simpan dan unggah ke TikTok</h3><p>Hasilnya menjadi file baru. Video asli kamu tidak ditimpa.</p></li>
+        </ol>
+        <p class="local">Semua diproses di PC kamu. Videonya tidak dikirim ke server kami.</p>
+      </div>
+      <img class="shot" src="img/aplikasi.webp" width="1400" height="1460" loading="lazy" alt="Tampilan FRAME ENGINE setelah video selesai diproses, dengan tombol Simpan hasil.">
+    </div>
+  </section>
+
+  <section class="wrap modes" id="mode">
+    <h2>Dua mode, sesuai panjang videomu</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Perbandingan mode">
+      <table>
+        <thead><tr><td></td><th scope="col">MAX QUALITY <span class="tag">Uji coba</span></th><th scope="col">FFMPEG METHOD</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Cocok untuk</th><td>Video di bawah 2 menit</td><td>Video di atas 2 menit</td></tr>
+          <tr><th scope="row">Bitrate yang disarankan</th><td>Di bawah 12 Mbps</td><td>Bisa di atas 12 Mbps</td></tr>
+          <tr><th scope="row">Yang perlu diketahui</th><td>Metode terbaru kami. Cek lagi kualitas videomu 8 sampai 12 jam setelah diunggah, dan kabari kami jika masih dikompres.</td><td>Video terlihat tertunda (delay) jika ditonton di TikTok versi web. Di aplikasi ponsel normal.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="wrap checker">
+    <h2>Cek sendiri hasilnya setelah tayang</h2>
+    <div>
+      <p>Tempel link video TikTok di Quality Checker. FRAME ENGINE membaca kualitas yang disediakan TikTok untuk video itu, jadi kamu tidak perlu menebak.</p>
+      <ul>
+        <li>Resolusi</li><li>Frame rate</li><li>Bitrate</li><li>Codec</li><li>Ukuran file</li>
+      </ul>
+      <p class="small">Data ditampilkan jika tersedia. Akun privat dan video yang dibatasi mungkin tidak bisa dicek.</p>
+    </div>
+  </section>
+
+  <section class="license" id="lisensi">
+    <div class="wrap license-grid">
+      <div>
+        <h2>Satu lisensi untuk satu PC</h2>
+        <!-- HARGA: ganti teks di dalam <p class="price"> dengan harga kamu, misalnya: Rp 00.000 -->
+        <p class="price">Tanyakan harga di Discord</p>
+        <div class="actions">
+          <a class="button light" href="https://discord.com/invite/E6PY8bBGnT" target="_blank" rel="noopener">Beli lisensi di Discord</a>
+          <a class="button outline" data-download href="https://github.com/MasAjie12/frame-engine/releases/latest">Download untuk Windows</a>
+        </div>
+      </div>
+      <ol>
+        <li>Download dan pasang FRAME ENGINE.</li>
+        <li>Buka aplikasinya, lalu klik <b>Salin ID</b> untuk menyalin Device ID.</li>
+        <li>Kirim Device ID itu ke kami lewat Discord.</li>
+        <li>Tempel license key yang kamu terima, lalu klik <b>Aktifkan License</b>.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap faq" id="tanya">
+    <h2>Tanya jawab</h2>
+    <div>
+      <details><summary>Apakah videoku pasti tidak dikompres?</summary><p>Kami tidak bisa menjamin. TikTok yang menentukan pemrosesan akhirnya, dan sistemnya bisa berubah kapan saja. MAX QUALITY juga masih dalam tahap uji coba. Jika hasilnya berubah, kami perbarui aplikasinya.</p></details>
+      <details><summary>Kenapa Windows menampilkan peringatan saat memasang?</summary><p>Installer kami belum memiliki sertifikat penerbit, jadi Windows bisa menampilkan peringatan SmartScreen. Pastikan kamu mengunduhnya dari halaman ini atau dari GitHub resmi kami sebelum melanjutkan.</p></details>
+      <details><summary>Apakah bisa dipakai di HP atau Mac?</summary><p>Belum. FRAME ENGINE hanya untuk Windows 10 dan 11 64-bit. Setelah diproses di PC, videonya bisa kamu pindahkan ke HP untuk diunggah.</p></details>
+      <details><summary>Video seperti apa yang didukung?</summary><p>File MP4 biasa dengan suara AAC mono atau stereo. Video tanpa suara, terkunci (terenkripsi), atau sudah pernah diproses tidak bisa dipakai.</p></details>
+      <details><summary>Bagaimana cara memperbarui aplikasi?</summary><p>Buka Settings, klik Periksa Pembaruan, lalu Download Update. Lisensi kamu tersimpan terpisah dari aplikasi.</p></details>
+      <details><summary>Bagaimana kalau aku ganti PC?</summary><p>Lisensi terikat pada satu Device ID. Hubungi kami di Discord sebelum ganti PC atau memasang ulang Windows.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="people">
+      <a href="https://www.tiktok.com/@masajie12" target="_blank" rel="noopener"><img src="img/as-game.webp" alt="" width="44" height="44">AS GAME di TikTok</a>
+      <a href="https://www.tiktok.com/@mas_xeon" target="_blank" rel="noopener"><img src="img/xeon.webp" alt="" width="44" height="44">Xeon di TikTok</a>
+      <a href="https://discord.com/invite/E6PY8bBGnT" target="_blank" rel="noopener">Discord</a>
+      <a href="https://github.com/MasAjie12/frame-engine/releases" target="_blank" rel="noopener">Semua versi</a>
+    </div>
+    <p>FRAME ENGINE dibuat oleh AS GAME. Produk ini tidak berafiliasi dengan TikTok.</p>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
